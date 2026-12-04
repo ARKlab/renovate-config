@@ -35,6 +35,13 @@
       "matchSourceUrls": [
         "https://github.com/dotnet/aspnet-api-versioning"
       ]
+    },
+    {
+      "groupName": "DotNetDiag.HealthChecks",
+      "description": "DotNetDiag HealthChecks group",
+      "matchSourceUrls": [
+        "https://github.com/DotNetDiag/HealthChecks"
+      ]
     }
   ]
 }
